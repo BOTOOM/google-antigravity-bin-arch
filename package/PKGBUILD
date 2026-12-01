@@ -1,7 +1,7 @@
 # Maintainer: Edward Diaz <edwardiaz.dev@gmail.com>
 
 pkgname=google-antigravity-bin
-pkgver=2.8.0
+pkgver=2.9.0
 pkgrel=1
 pkgdesc="Google Antigravity IDE (binary) - Precompiled official tar.gz repackaged for Arch - An agentic development platform from Google, evolving the IDE into the agent-first era."
 arch=('x86_64')
@@ -23,11 +23,11 @@ depends=('alsa-lib'
     'fd')
 makedepends=('tar')
 options=('!strip')
-source=("https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.8.0-6733682917113856/linux-x64/Antigravity%20IDE.tar.gz"
+source=("https://edgedl.me.gvt1.com/edgedl/release2/j0qc3/antigravity/stable/2.9.0-4671306730438656/linux-x64/Antigravity%20IDE.tar.gz"
     "antigravity-ide.desktop"
     "antigravity-ide-url-handler.desktop"
     "antigravity-ide.png")
-sha256sums=('7baa36baab285cb46101af958b8f7be6305458db9a44d8b3d0938d61f38597d7'
+sha256sums=('f0193df2558e35ff98fafe829a5c318a1ae0957942343597eb9f97098e276b23'
     'SKIP'
     'SKIP'
     'SKIP')
